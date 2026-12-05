@@ -34,8 +34,6 @@ const isEven = (n) => n % 2 === 0;
 // Requirement 4: Arrow function 2
 const isPositive = (n) => n > 0;
 
-const arr1 = [-2, 1, 2, 3];
-
 
 // Requirement 3: Spread operator on arrays
 const combinedFiltered = [...filtered1, ...filtered2];
