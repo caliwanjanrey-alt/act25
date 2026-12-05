@@ -44,8 +44,3 @@ class Book extends Item {
   }
 }
 
-// Requirement 3: Array
-const library = [
-  new Book("JS Guide", 300),
-  new Book("React Essentials", 250)
-];
