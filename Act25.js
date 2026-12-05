@@ -31,6 +31,4 @@ console.log(myCar.stop());
 
 // Requirement 1: Object literal 1
 const obj1 = { a: 1 };
-// Requirement 1: Object literal 2
-const obj2 = { b: 2 };
 
