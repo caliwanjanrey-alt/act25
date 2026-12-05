@@ -36,6 +36,3 @@ const obj2 = { b: 2 };
 // Requirement 1: Object literal 3
 const obj3 = { c: 3 };
 
-// Requirement 2: Spread operator on objects
-const merged = { ...obj1, ...obj2, ...obj3 };
-
