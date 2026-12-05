@@ -29,11 +29,5 @@ console.log(myCar.drive());
 console.log(myCar.park());
 console.log(myCar.stop());
 
-// Requirement 1: Class 1
-class Item {
-  constructor(name) {
-    this.name = name;
-  }
-}
 
 
