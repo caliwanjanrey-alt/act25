@@ -31,8 +31,7 @@ console.log(myCar.stop());
 
 // Requirement 4: Arrow function 1
 const isEven = (n) => n % 2 === 0;
-// Requirement 4: Arrow function 2
-const isPositive = (n) => n > 0;
+
 
 
 // Requirement 3: Spread operator on arrays
