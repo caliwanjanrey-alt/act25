@@ -3,10 +3,10 @@ class Vehicle {
     this.brand = brand;
   }
   start() {
-    return `${this.brand} engine started.`;
+    return `${this.brand} engine starteds.`;
   }
   stop() {
-    return `${this.brand} engine stopped.`;
+    return `${this.brand} engine stoppeds.`;
   }
 }
 
