@@ -44,4 +44,4 @@ const { a } = obj1;
 // Requirement 3: Destructured object 2
 const { b, c } = merged;
 
-console.log(a, b, c);
+
