@@ -41,7 +41,4 @@ const merged = { ...obj1, ...obj2, ...obj3 };
 
 // Requirement 3: Destructured object 1
 const { a } = obj1;
-// Requirement 3: Destructured object 2
-const { b, c } = merged;
-
 
