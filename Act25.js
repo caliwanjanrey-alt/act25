@@ -29,6 +29,3 @@ console.log(myCar.drive());
 console.log(myCar.park());
 console.log(myCar.stop());
 
-// Requirement 1: Object literal 1
-const obj1 = { a: 1 };
-
