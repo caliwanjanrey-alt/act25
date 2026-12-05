@@ -35,7 +35,6 @@ const isEven = (n) => n % 2 === 0;
 const isPositive = (n) => n > 0;
 
 const arr1 = [-2, 1, 2, 3];
-const arr2 = [4, -5, 6, 7];
 
 
 // Requirement 3: Spread operator on arrays
