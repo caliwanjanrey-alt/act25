@@ -39,6 +39,3 @@ const obj3 = { c: 3 };
 // Requirement 2: Spread operator on objects
 const merged = { ...obj1, ...obj2, ...obj3 };
 
-// Requirement 3: Destructured object 1
-const { a } = obj1;
-
