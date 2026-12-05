@@ -29,9 +29,6 @@ console.log(myCar.drive());
 console.log(myCar.park());
 console.log(myCar.stop());
 
-// Requirement 4: Arrow function 1
-const isEven = (n) => n % 2 === 0;
-
 
 
 // Requirement 3: Spread operator on arrays
